@@ -15,6 +15,13 @@ public class HomePage {
     }
 
     public void navigateToUpcomingBikes(){
+
+
+
+
+//        HAI THIS IS RAJA
+
+
         String newBikes = LocatorReader.getNewBikes();
         WebElement ele = driver.findElement(By.xpath(newBikes));
         Actions act = new Actions(driver);
